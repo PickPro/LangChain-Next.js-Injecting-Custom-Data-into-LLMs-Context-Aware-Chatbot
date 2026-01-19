@@ -38,7 +38,8 @@ The project is broken down into 4 examples of increasing complexity:
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/gitdagray/nextjs-langchain-rag.git](https://github.com/gitdagray/nextjs-langchain-rag.git)
+    git clone git@github.com:PickPro/LangChain-Next.js-Injecting-Custom-Data-into-LLMs-Context-Aware-Chatbot.git
+
     ```
 
 2.  **Install Dependencies**
@@ -64,5 +65,3 @@ The project is broken down into 4 examples of increasing complexity:
     * *The bot reads the loaded JSON and answers "Topeka".*
 3.  Ask: *"What is the state bird?"*
     * *If "bird" is not in your JSON file, the bot will reply that it doesn't have that information (as instructed by the prompt), proving it is grounded in your data.*
-
-```
